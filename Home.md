@@ -12,6 +12,14 @@ Puede crear documentos en PDF en base a plantillas HTML. Dichas plantillas son d
 
 
 
+## Instalar
+
+```bash	
+PM > Install-Package Jaguar.Reporting.Pdf -Pre
+```
+
+
+
 ## ¿Cómo usar?
 
 * [Crear un archivo de reporte](ArchivoConfiguracion).
@@ -20,7 +28,7 @@ Puede crear documentos en PDF en base a plantillas HTML. Dichas plantillas son d
   * [HTML](Plantillas/HTML)
   * [Excel](Excel)
   * [PDF](PDF)
-* Descargar o guardar el documento.
+* [Ejecutar reporte](Ejecutar)
 
 
 
