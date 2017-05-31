@@ -105,7 +105,7 @@ Una consulta base puede requerir argumentos, para ello debe incluir la clave `re
 ```json
 "sql": [
     {
-        "name": "data",
+        "name": "alumnos",
         "script": "SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId",
         "required": [ "maestroId" ]
     }
