@@ -121,7 +121,9 @@ Es posible cambiar la consulta base de acuerdo a si existe o no las variables en
 Supongamos que el reporte se ejecuta con la consulta que hemos hecho, pero ahora queremos que si el reporte recibe el parámetro `@claseId` se lo agreguemos a la consulta, entonces quedaría así:
 
 ```sql
-SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId AND ClaseId = @claseId
+SELECT Id, Nombre, Apellido 
+FROM Alumnos 
+WHERE Maestro = @maestroId AND ClaseId = @claseId
 ```
 
 ¿Qué pasa cuando no tenemos esa variable?, es ahí donde podemos quitarla o agregarla si se requiere de la siguiente manera usando la clave `replaces`.
@@ -131,10 +133,10 @@ SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId AND ClaseId 
     {
         "name": "data",
         "script": "SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId %FiltrarPorClase%",
-        "required": [ "maestroId" ]
+        "required": [ "maestroId" ],
         "replaces": [
             "token": "FiltrarPorClase",
-            "when": "claseId"
+            "when": "claseId",
             "script": "AND ClaseId = @claseId"
         ]
     }
