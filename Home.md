@@ -16,7 +16,10 @@ Puede crear documentos en PDF en base a plantillas HTML. Dichas plantillas son d
 
 * [Crear un archivo de reporte](ArchivoConfiguracion).
 * [Generar una consulta a la base de datos.](ConsultaSQL)
-* Crear una plantilla HTML.
+* Crear una plantilla.
+  * [HTML](Plantillas/HHTML)
+  * [Excel](Plantillas/Excel)
+  * [PDF](Plantillas/PDF)
 * Descargar o guardar el documento.
 
 
