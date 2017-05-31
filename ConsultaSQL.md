@@ -148,7 +148,9 @@ WHERE Maestro = @maestroId AND ClaseId = @claseId
 De tal manera que ahora en nuestra consulta base, podemos agregar `%FiltrarPorClase%` (encerrados entre signos de porcentaje), así, cuando (`when`) exista la variable `claseId` asignada en el reporte, se sustituirá `%FiltrarPorClase%` por el valor de `script` quedando de la siguiente manera:
 
 ```sql
-SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId AND ClaseId = @claseId
+SELECT Id, Nombre, Apellido
+FROM Alumnos 
+WHERE Maestro = @maestroId AND ClaseId = @claseId
 ```
 
 Eso se hará justo antes de ejecutar la consulta.
