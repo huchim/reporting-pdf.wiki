@@ -15,7 +15,7 @@ El reporte debe tener cierta información como metadatos que permita localizarlo
     "description": "Listado de nombre y apellido de alumnos.",
     "private": false,
     "autorun": false,
-    "authors": [ "Carlos Jesús Huchim Ahumada <huchim@live.com.mx>" ],
+    "authors": [ "Carlos Jesús Huchim Ahumada <info@huchim.com>" ],
     "homepage": "https://huchim.com",
     "keywords": [ "ejemplo", "demo" ],
     "version": "1.0.0",
