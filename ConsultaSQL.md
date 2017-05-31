@@ -135,9 +135,11 @@ WHERE Maestro = @maestroId AND ClaseId = @claseId
         "script": "SELECT Id, Nombre, Apellido FROM Alumnos WHERE Maestro = @maestroId %FiltrarPorClase%",
         "required": [ "maestroId" ],
         "replaces": [
-            "token": "FiltrarPorClase",
-            "when": "claseId",
-            "script": "AND ClaseId = @claseId"
+            {
+                "token": "FiltrarPorClase",
+                "when": "claseId",
+                "script": "AND ClaseId = @claseId"
+            }
         ]
     }
 ]
